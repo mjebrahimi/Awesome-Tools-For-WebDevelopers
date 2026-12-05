@@ -156,6 +156,7 @@ If you liked this repo or find it useful, please give it a star. Thanks!
 - https://hetrixtools.com/
 - https://www.freshworks.com/
 - https://www.uptimedoctor.com/
+- https://github.com/NikKurkov/sitewatcher - Self-hosted website monitoring with uptime history and TLS/domain expiry checks.
 
 ### Text Compare / Difference Checker
 - https://www.diffchecker.com/
