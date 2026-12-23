@@ -40,6 +40,7 @@ If you liked this repo or find it useful, please give it a star. Thanks!
 - https://tinypng.com/
 - https://kraken.io/
 - https://compressjpeg.com/
+- https://imagecompressor.dev/
     
 ### Unminify HTML, CSS and JS
 - https://www.unminify2.com/
@@ -62,6 +63,7 @@ If you liked this repo or find it useful, please give it a star. Thanks!
 - https://jsonformatter.org/
 - https://www.jsonformatter.io/
 - https://textcompare-jsonformatter.com/
+- https://jsonformatter.dev/
 
 ### Browse JSON in TreeView
 - https://jsonviewer.stack.hu/
