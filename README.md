@@ -34,6 +34,7 @@ If you liked this repo or find it useful, please give it a star. Thanks!
 - [Port Checker](#port-checker)
 - [SSL/TLS Checker](#ssltls-checker)
 - [Security Checker](#security-checker)
+- [Design Context](https://neocortexai.in/design-context) - Chrome extension that extracts DESIGN.md design systems, color/font tokens, and Tailwind v4 CSS variables from any webpage.
 
 ### Image Compressor
 - https://compressor.io/
